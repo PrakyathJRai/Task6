@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    background-color: #e6e6e6; /* light page background */
+}
+
+/* The Box */
+.box {
+    width: 300px;
+    height: 150px;
+
+    background-color: #cfcfcf; /* light grey box */
+    border: 2px solid black;
+
+    margin-top: 80px;     /* space OUTSIDE the box (top) */
+    margin-left: 60px;    /* move box from left side */
+
+    padding-top: 30px;    /* space INSIDE the box (top) */
+    padding-left: 10px;   /* small left padding */
+
+    font-size: 16px;
+}
